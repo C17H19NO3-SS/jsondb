@@ -1,6 +1,6 @@
 {
   "name": "@synchjs/jsondb",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "A simple, lodash-powered JSON database with dot notation support.",
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
@@ -24,7 +24,7 @@
     "local"
   ],
   "author": "",
-  "license": "ISC",
+  "license": "MIT",
   "peerDependencies": {
     "typescript": "^5"
   },

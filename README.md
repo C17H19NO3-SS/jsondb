@@ -117,4 +117,4 @@ Ran 8 tests across 1 file. [90.00ms]
 
 ## License
 
-ISC
+MIT
